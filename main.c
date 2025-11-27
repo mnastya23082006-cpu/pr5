@@ -1,3 +1,4 @@
+// Версия без поддержки Linux - только для Windows
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
